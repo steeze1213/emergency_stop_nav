@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# YOLO weights (download separately, see README)
+*.pt
+*.onnx
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+test_*.jpg
+cam_*.jpg
+stream_*.jpg
